@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="340" viewBox="0 0 860 340" role="img" aria-labelledby="t">
+<title id="t">Alessandro Gorla: animated tmux session, intro and link to the portfolio</title>
+<style>
+text{font-family:"JetBrains Mono","Fira Code",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;fill:#cdd6f4}
+.m{fill:#a6adc8} .s{font-size:13px} .b{font-weight:700;font-size:22px}
+.in{animation:in .5s ease-out both}
+.type{animation:type 1.2s steps(13) .6s both}
+.cur{animation:blink 1s steps(1) infinite}
+@keyframes in{from{opacity:0;transform:translateY(4px)}}
+@keyframes type{from{transform:translateX(-129px)}}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="860" height="340" rx="10" fill="#181825"/>
+<rect x="6" y="14" width="590" height="282" fill="#1e1e2e" stroke="#b4befe"/>
+<rect x="18" y="6" width="102" height="16" fill="#1e1e2e"/>
+<text x="24" y="19" class="s">0:whoami.sh</text>
+<rect x="602" y="14" width="252" height="282" fill="#1e1e2e" stroke="#585b70"/>
+<rect x="614" y="6" width="64" height="16" fill="#1e1e2e"/>
+<text x="620" y="19" class="s m">1:info</text>
+<text x="28" y="58" class="b">Alessandro Gorla</text>
+<text x="28" y="96"><tspan fill="#a6e3a1">$</tspan> ./whoami.sh</text>
+<rect class="type" x="157" y="80" width="129" height="22" fill="#1e1e2e"/>
+<text x="28" y="130" class="in" style="animation-delay:2.0s">Hey human 👋 Welcome to Alessandro Gorla&#x27;s GitHub.</text>
+<text x="28" y="156" class="in" style="animation-delay:2.5s">Three Proxmox nodes, two sites, a house that switches itself on:</text>
+<text x="28" y="182" class="in" style="animation-delay:3.0s">let&#x27;s say he makes things work. Usually on the first try.</text>
+<a href="https://alessandrogorla.it"><text x="28" y="222" class="in" style="animation-delay:3.8s"><tspan fill="#cba6f7">The rest of the portfolio lives here →</tspan> <tspan fill="#89b4fa" text-decoration="underline">alessandrogorla.it</tspan></text></a>
+<g class="in" style="animation-delay:4.3s"><text x="28" y="262"><tspan fill="#a6e3a1">$</tspan></text><rect class="cur" x="44" y="248" width="9" height="18" fill="#f5e0dc"/></g>
+<g class="in" style="animation-delay:1.0s"><text x="620" y="54" class="s m">role</text><text x="620" y="74">DevOps /</text><text x="620" y="93">Infrastructure Engineer</text></g>
+<g class="in" style="animation-delay:1.2s"><text x="620" y="122" class="s m">location</text><text x="620" y="142">Abbiategrasso (MI)</text></g>
+<g class="in" style="animation-delay:1.5s"><text x="620" y="171" class="s m">now</text><text x="620" y="191">Rust 🦀</text></g>
+<g class="in" style="animation-delay:1.8s"><text x="620" y="220" class="s m">web</text><text x="620" y="240">alessandrogorla.it</text></g>
+<rect x="6" y="306" width="848" height="26" rx="4" fill="#11111b"/>
+<text x="16" y="324" class="s"><tspan fill="#a6e3a1">[portfolio]</tspan>  <tspan fill="#b4befe">0:whoami.sh*</tspan>  <tspan class="m">1:homelab</tspan>  <tspan class="m">2:projects</tspan>  <tspan class="m">3:moonlander</tspan></text>
+<text x="844" y="324" class="s m" text-anchor="end">en</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="70" viewBox="0 0 860 70" role="img" aria-labelledby="t">
+<title id="t">Un granchio Rust che attraversa la barra di stato</title>
+<style>text{font-family:"JetBrains Mono","Fira Code",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;fill:#cdd6f4}
+.m{fill:#a6adc8} .s{font-size:12px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+.walk{transform:translate(430px,0);animation:walk 14s linear -6s infinite} @keyframes walk{from{transform:translate(-40px,0)}to{transform:translate(900px,0)}}
+.bob{animation:bob .4s steps(2) infinite} @keyframes bob{50%{transform:translateY(-2px)}}</style>
+<rect width="860" height="70" rx="10" fill="#181825"/>
+<g class="walk"><g class="bob"><g stroke="#fab387" stroke-width="2.5" stroke-linecap="round"><path d="M-8 30 l-6 9"/><path d="M-3 30 l-5 9"/><path d="M3 30 l5 9"/><path d="M8 30 l6 9"/><path d="M-12 22 l-8 -8 M12 22 l8 -8"/></g><circle cx="-21" cy="12" r="5" fill="#fab387"/><circle cx="21" cy="12" r="5" fill="#fab387"/><ellipse cx="0" cy="25" rx="16" ry="9" fill="#fab387"/><circle cx="-5" cy="17" r="2.6" fill="#11111b"/><circle cx="5" cy="17" r="2.6" fill="#11111b"/></g></g>
+<rect x="6" y="42" width="848" height="22" rx="4" fill="#11111b"/>
+<text x="16" y="58" class="s"><tspan fill="#a6e3a1" style="fill:#a6e3a1">[portfolio]</tspan>  <tspan class="m">0:presentati.sh  1:homelab  2:progetti  3:moonlander</tspan></text>
+<text x="844" y="58" class="s" text-anchor="end" fill="#fab387" style="fill:#fab387">in questo periodo: Rust 🦀</text>
+</svg>

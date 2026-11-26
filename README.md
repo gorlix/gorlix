@@ -1,15 +1,15 @@
 <div align="right"><a href="README.en.md">🇬🇧 Switch to English</a></div>
 
-```rust
-       db    88     888888 .dP"Y8 .dP"Y8    db    88b 88 8888b.  88""Yb  dP"Yb 
-      dPYb   88     88__   `Ybo." `Ybo."   dPYb   88Yb88  8I  Yb 88__dP dP   Yb
-     dP__Yb  88  .o 88""   o.`Y8b o.`Y8b  dP__Yb  88 Y88  8I  dY 88"Yb  Yb   dP
-    dP""""Yb 88ood8 888888 8bodP' 8bodP' dP""""Yb 88  Y8 8888Y"  88  Yb  YbodP 
-     dP""b8  dP"Yb  88""Yb 88        db                                        
-    dP   `" dP   Yb 88__dP 88       dPYb                                       
-    Yb  "88 Yb   dP 88"Yb  88  .o  dP__Yb                                      
-     YboodP  YbodP  88  Yb 88ood8 dP""""Yb                                     
-```
+<p align="center">
+  <a href="https://alessandrogorla.it"><img src="assets/header-it.svg" alt="Alessandro Gorla, DevOps / Infrastructure Engineer: apri il portfolio" width="860"/></a>
+</p>
+
+<p align="center"><b>Allora, chi sei?</b></p>
+<p align="center">
+  <a href="https://alessandrogorla.it/human/"><img src="assets/choice-human-it.svg" alt="[1] Umano" width="270"/></a>
+  <a href="https://alessandrogorla.it/recruiter/"><img src="assets/choice-recruiter-it.svg" alt="[2] Recruiter" width="270"/></a>
+  <a href="https://alessandrogorla.it/agent/"><img src="assets/choice-agent-it.svg" alt="[3] AI Agent" width="270"/></a>
+</p>
 
 <p align="center">
 Smanetto, rompo cose e poi le rimetto insieme meglio di prima.<br/>
@@ -23,15 +23,18 @@ Il tempo che avanza lo do al <b>Rotaract Abbiategrasso</b>, dove sono il papà d
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/gorla-alessandro"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:ale.gorla2002@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://dev.to/gorlix"><img src="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="dev.to"/></a>
-  <a href="https://twitter.com/goorlix"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"/></a>
+  <a href="https://alessandrogorla.it"><img src="https://img.shields.io/badge/alessandrogorla.it-1e1e2e?style=for-the-badge&logo=gnometerminal&logoColor=a6e3a1" alt="Portfolio"/></a>
+  <a href="https://linkedin.com/in/gorla-alessandro"><img src="https://img.shields.io/badge/LinkedIn-1e1e2e?style=for-the-badge&logo=linkedin&logoColor=89b4fa" alt="LinkedIn"/></a>
+  <a href="mailto:ale.gorla2002@gmail.com"><img src="https://img.shields.io/badge/Email-1e1e2e?style=for-the-badge&logo=gmail&logoColor=f38ba8" alt="Email"/></a>
+  <a href="https://dev.to/gorlix"><img src="https://img.shields.io/badge/dev.to-1e1e2e?style=for-the-badge&logo=devdotto&logoColor=cdd6f4" alt="dev.to"/></a>
+  <a href="https://twitter.com/goorlix"><img src="https://img.shields.io/badge/Twitter-1e1e2e?style=for-the-badge&logo=twitter&logoColor=89dceb" alt="Twitter"/></a>
 </p>
 
 ---
 
-## 🏗️ Progetto in evidenza — Homelab
+<img src="assets/sec-homelab-it.svg" alt="Homelab: tre nodi e una casa che si accende da sola" width="860"/>
+
+## ❯ Progetto in evidenza — Homelab
 
 > Il mio progetto più grande e ambizioso: un **homelab autogestito**, pensato come palestra di apprendimento continuo.
 > Networking, container, self-hosting, automazione e, soprattutto, documentazione seria, messa giù nero su bianco
@@ -43,7 +46,9 @@ Il tempo che avanza lo do al <b>Rotaract Abbiategrasso</b>, dove sono il papà d
 
 ---
 
-## 🚀 Progetti
+<img src="assets/sec-projects-it.svg" alt="Supernote che manda lo schermo al PC" width="860"/>
+
+## ❯ Progetti
 
 ### 🤖 Vibecoded
 > Qui il codice l'ha scritto l'AI: mie le scelte infrastrutturali e le decisioni di design ingegneristico,
@@ -75,7 +80,9 @@ Il tempo che avanza lo do al <b>Rotaract Abbiategrasso</b>, dove sono il papà d
 
 ---
 
-## ⌨️ Una cosa di cui vado fiero — il mio layout ZSA Moonlander
+<img src="assets/sec-moonlander-it.svg" alt="Tastiera split Moonlander" width="860"/>
+
+## ❯ Una cosa di cui vado fiero — il mio layout ZSA Moonlander
 
 > Ho passato *troppe* ore a limare il layout della mia tastiera split ergonomica, e ne è uscito qualcosa cucito addosso a me:
 > - un **layer da gaming** che mi lascia le dita nella posizione corretta di scrittura, senza rinunciare ai comandi che mi servono;
@@ -87,4 +94,4 @@ Il tempo che avanza lo do al <b>Rotaract Abbiategrasso</b>, dove sono il papà d
 
 ---
 
-<p align="center"><i>🌱 In questo periodo mi sto divertendo con <b>Rust</b>.</i></p>
+<p align="center"><img src="assets/footer-it.svg" alt="In questo periodo mi sto divertendo con Rust." width="860"/></p>

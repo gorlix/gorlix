@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="60" viewBox="0 0 270 60" role="img" aria-labelledby="t">
+<title id="t">[2] Recruiter: CV in 30 secondi</title>
+<style>text{font-family:"JetBrains Mono","Fira Code",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;fill:#cdd6f4}
+.m{fill:#a6adc8} .s{font-size:12px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="268" height="58" rx="8" fill="#1e1e2e" stroke="#89b4fa" stroke-width="1.5"/>
+<text x="18" y="27"><tspan fill="#89b4fa" style="fill:#89b4fa">[2]</tspan> Recruiter <tspan class="m">↗</tspan></text>
+<text x="18" y="46" class="s m">CV in 30 secondi</text>
+</svg>

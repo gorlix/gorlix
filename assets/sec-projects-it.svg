@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="110" viewBox="0 0 860 110" role="img" aria-labelledby="t">
+<title id="t">Supernote che disegna e manda lo schermo al PC via socat</title>
+<style>text{font-family:"JetBrains Mono","Fira Code",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;fill:#cdd6f4}
+.m{fill:#a6adc8} .s{font-size:12px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+.ink{stroke-dasharray:100;animation:ink 5s ease-in-out infinite} .late{animation-delay:.6s}
+@keyframes ink{0%{stroke-dashoffset:100}45%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:0;opacity:0}}
+.bit{animation:bit 2.1s linear infinite} @keyframes bit{to{transform:translateX(330px)}}</style>
+<rect width="860" height="110" rx="10" fill="#181825"/>
+<rect x="6" y="14" width="848" height="88" fill="#1e1e2e" stroke="#89b4fa"/>
+<rect x="18" y="6" width="87" height="16" fill="#1e1e2e"/>
+<text x="24" y="18" class="s" fill="#89b4fa" style="fill:#89b4fa">2:progetti</text>
+<rect x="40" y="24" width="74" height="76" rx="6" fill="#313244" stroke="#cdd6f4"/>
+<rect x="47" y="31" width="60" height="62" fill="#f5e0dc"/>
+<g transform="translate(44 22) scale(.62)"><path class="ink" d="M14 52 C24 20 34 20 40 40 S56 64 64 30 S78 12 84 46" fill="none" stroke="#11111b" stroke-width="3" stroke-linecap="round" pathLength="100"/></g>
+<path d="M114 62 H460" stroke="#585b70" stroke-width="2"/>
+<text x="230" y="54" class="s m">socat ⇄ tcp</text>
+<rect class="bit" x="120" y="59" width="8" height="6" fill="#89b4fa" style="animation-delay:-0.0s"/>
+<rect class="bit" x="120" y="59" width="8" height="6" fill="#89b4fa" style="animation-delay:-0.7s"/>
+<rect class="bit" x="120" y="59" width="8" height="6" fill="#89b4fa" style="animation-delay:-1.4s"/>
+<rect x="460" y="26" width="140" height="66" rx="4" fill="#313244" stroke="#cdd6f4"/>
+<rect x="467" y="32" width="126" height="54" fill="#11111b"/>
+<rect x="515" y="92" width="30" height="6" fill="#45475a"/>
+<g transform="translate(482 28) scale(.62)"><path class="ink late" d="M14 52 C24 20 34 20 40 40 S56 64 64 30 S78 12 84 46" fill="none" stroke="#f5e0dc" stroke-width="3" stroke-linecap="round" pathLength="100"/></g>
+<text x="640" y="58" class="m">Supernote Manta</text>
+<text x="640" y="80" class="s m">→ sn-tcp-tunnel</text>
+</svg>
