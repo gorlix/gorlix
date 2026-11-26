@@ -23,12 +23,12 @@ L = {
  'it': dict(proj='progetti', homelab_t='Homelab: tre nodi con LED accesi, pacchetti verso una casa che accende le luci',
    proj_t='Supernote che disegna e manda lo schermo al PC via socat', kb_t='Tastiera split Moonlander con tasti che si premono e cambio di layer',
    crab_t='Un granchio Rust che attraversa la barra di stato', online='3/3 nodi online', lights='luci: auto',
-   layers=('layer 0 · base', 'layer 1 · gaming'), rust='in questo periodo: Rust',
+   layers=('layer 0 · base', 'layer 1 · gaming'), rust='in questo periodo: Rust', os_t='Grafo git: branch che si staccano da main e rientrano con un merge', merged='PR accettate',
    choices=[('human', 'Umano', 'entra nel mondo 3D', 'green'), ('recruiter', 'Recruiter', 'CV in 30 secondi', 'blue'), ('agent', 'AI Agent', 'agent.md · llms.txt', 'mauve')]),
  'en': dict(proj='projects', homelab_t='Homelab: three nodes with blinking LEDs, packets flowing to a house that turns its lights on',
    proj_t='A Supernote drawing and streaming its screen to the PC over socat', kb_t='Moonlander split keyboard with keys being pressed and a layer switch',
    crab_t='A Rust crab walking across the status bar', online='3/3 nodes online', lights='lights: auto',
-   layers=('layer 0 · base', 'layer 1 · gaming'), rust='these days: Rust',
+   layers=('layer 0 · base', 'layer 1 · gaming'), rust='these days: Rust', os_t='Git graph: branches leaving main and coming back with a merge', merged='merged PRs',
    choices=[('human', 'Human', 'step into the 3D world', 'green'), ('recruiter', 'Recruiter', 'CV in 30 seconds', 'blue'), ('agent', 'AI Agent', 'agent.md · llms.txt', 'mauve')]),
 }
 
@@ -77,9 +77,24 @@ for lang, c in L.items():
            '.bit{animation:bit 2.1s linear infinite} @keyframes bit{to{transform:translateX(330px)}}')
     write(f'sec-projects-{lang}.svg', svg(860, 110, c['proj_t'], b, css))
 
-    # 3:moonlander, split keyboard typing on its own
+
+    # 3:opensource, a git graph: feature branches leave main and merge back
+    b = pane(860, 110, '3:opensource', C['teal'])
+    b += f'<path d="M30 70 H560" stroke="{C["s2"]}" stroke-width="2"/>\n<text x="30" y="96" class="s m">main</text>\n'
+    for k, (x0, col) in enumerate(((50, 'teal'), (210, 'blue'), (370, 'mauve'))):
+        d = f'M{x0} 70 C{x0+20} 70 {x0+20} 38 {x0+45} 38 H{x0+105} C{x0+130} 38 {x0+130} 70 {x0+150} 70'
+        b += f'<path class="br" d="{d}" fill="none" stroke="{C[col]}" stroke-width="2.5" pathLength="100" style="animation-delay:{k*1.2:.1f}s"/>\n'
+        for j in range(3): b += f'<circle cx="{x0+50+j*25}" cy="38" r="4" fill="{C["base"]}" stroke="{C[col]}" stroke-width="2" class="cm" style="animation-delay:{k*1.2+.4+j*.25:.2f}s"/>\n'
+        b += f'<circle class="mg" cx="{x0+150}" cy="70" r="6" fill="{C[col]}" style="animation-delay:{k*1.2+1.1:.1f}s"/>\n'
+    b += f'<text x="590" y="52"><tspan fill="{C["teal"]}" style="fill:{C["teal"]}">●</tspan> Paca-AI <tspan class="m">· 18 {e(c["merged"])}</tspan></text>\n'
+    b += f'<text x="590" y="78"><tspan fill="{C["mauve"]}" style="fill:{C["mauve"]}">●</tspan> Rotaract <tspan class="m">· 35 {e(c["merged"])}</tspan></text>\n'
+    css = ('.br{stroke-dasharray:100;animation:br 4.8s ease-in-out infinite both} @keyframes br{0%{stroke-dashoffset:100}40%,90%{stroke-dashoffset:0}100%{stroke-dashoffset:0;opacity:0}}\n'
+           '.cm,.mg{animation:pop 4.8s ease-out infinite both} @keyframes pop{0%{opacity:0}8%,90%{opacity:1}100%{opacity:0}}')
+    write(f'sec-opensource-{lang}.svg', svg(860, 110, c['os_t'], b, css))
+
+    # 4:moonlander, split keyboard typing on its own
     random.seed(3)
-    b = pane(860, 144, '3:moonlander', C['pink'])
+    b = pane(860, 144, '4:moonlander', C['pink'])
     def half(x0, flip):
         s = ''
         for r in range(4):
@@ -109,7 +124,7 @@ for lang, c in L.items():
             f'<circle cx="-5" cy="17" r="2.6" fill="{C["crust"]}"/><circle cx="5" cy="17" r="2.6" fill="{C["crust"]}"/></g></g>\n')
     b = (f'<rect width="860" height="70" rx="10" fill="{C["mantle"]}"/>\n{crab}'
          f'<rect x="6" y="42" width="848" height="22" rx="4" fill="{C["crust"]}"/>\n'
-         f'<text x="16" y="58" class="s"><tspan fill="{C["green"]}" style="fill:{C["green"]}">[portfolio]</tspan>  <tspan class="m">0:{"presentati.sh" if lang=="it" else "whoami.sh"}  1:homelab  2:{c["proj"]}  3:moonlander</tspan></text>\n'
+         f'<text x="16" y="58" class="s"><tspan fill="{C["green"]}" style="fill:{C["green"]}">[portfolio]</tspan>  <tspan class="m">0:{"presentati.sh" if lang=="it" else "whoami.sh"}  1:homelab  2:{c["proj"]}  3:opensource  4:moonlander</tspan></text>\n'
          f'<text x="844" y="58" class="s" text-anchor="end" fill="{C["peach"]}" style="fill:{C["peach"]}">{e(c["rust"])} 🦀</text>\n')
     css = ('.walk{transform:translate(430px,0);animation:walk 14s linear -6s infinite} @keyframes walk{from{transform:translate(-40px,0)}to{transform:translate(900px,0)}}\n'
            '.bob{animation:bob .4s steps(2) infinite} @keyframes bob{50%{transform:translateY(-2px)}}')

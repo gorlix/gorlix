@@ -53,13 +53,17 @@ Il tempo che avanza lo do al <b>Rotaract Abbiategrasso</b>, dove sono il papà d
 ### 🤖 Vibecoded
 > Qui il codice l'ha scritto l'AI: mie le scelte infrastrutturali e le decisioni di design ingegneristico,
 > l'architettura e la direzione. Piccoli, utili, e risolvono un problema vero.
-> Quasi tutti ruotano attorno al mio ebook reader [Supernote Manta](https://supernote.com).
+> Molti ruotano attorno al mio ebook reader [Supernote Manta](https://supernote.com).
 
 | Repo | Cosa fa |
 |------|---------|
 | **[sn_make_space](https://github.com/gorlix/sn_make_space)** | Plugin per Supernote che libera spazio sul dispositivo. |
 | **[sn-tcp-tunnel](https://github.com/gorlix/sn-tcp-tunnel)** | Il mio preferito 😎 — attiva `socat` per incapsulare il flusso video TCP via cavo, così fai streaming anche con reti restrittive o senza connessione. |
 | **[SuperFlow](https://github.com/gorlix/SuperFlow)** | Plugin di automazione ambizioso, con un sistema di Add-on scrivibili dalla community. *(WIP)* |
+| **[supernote-plugin-dev](https://github.com/gorlix/supernote-plugin-dev)** | Skill per agenti AI che sviluppano plugin Supernote: API, insidie e workflow verificati sul campo, nel formato aperto Agent Skills. |
+| **[claude-chat-verticali](https://github.com/gorlix/claude-chat-verticali)** | Mod di Claude Code: una chat per ogni task o argomento, passaggio di consegne con un brief in una nuova finestra tmux e ritorno del risultato alla chat madre. |
+| **[claude-multi-view](https://github.com/gorlix/claude-multi-view)** | Mod di Claude Code per lavorare con più chat e agenti: banda di stato con limiti 5h/settimana e contesto, pannello agenti, sessioni e task PACA. |
+| **[pallino-mcp](https://github.com/gorlix/pallino-mcp)** | Server MCP per Pallino Cloud: spazi, progetti, note e task da un client AI. stdio o HTTP, con OAuth per i connettori di claude.ai. |
 
 ### 🧠 Con supporto AI (ma non solo vibecoding)
 > Progettati da me, con l'AI come copilota. La testa e l'infrastruttura sono mie, qui sul codice
@@ -77,6 +81,20 @@ Il tempo che avanza lo do al <b>Rotaract Abbiategrasso</b>, dove sono il papà d
 | Repo | Cosa fa |
 |------|---------|
 | **[my-adept](https://github.com/gorlix/my-adept)** | Firmware del mio trackball [Ploopy Adept](https://ploopy.co) customizzato, con comandi e integrazioni per KDE. *(La doc l'ha aiutata l'AI, il codice no.)* |
+
+---
+
+<img src="assets/sec-opensource-it.svg" alt="Grafo git con branch che rientrano in main" width="860"/>
+
+## ❯ Open source — contributi
+
+> Non solo repo miei: quando uno strumento che uso mi manca di qualcosa, apro una PR.
+
+| Progetto | Cosa ho fatto |
+|----------|---------------|
+| **[Paca](https://github.com/Paca-AI/paca)** | Alternativa AI-native e open source a Jira e Trello, dove persone e agenti AI lavorano sulla stessa board. **18 PR accettate** tra core e plugin ([paca](https://github.com/Paca-AI/paca/pulls?q=is%3Apr+author%3Agorlix+is%3Amerged), paca-plugin-gitlab, paca-plugin-github, plugin-sdk-go, paca-plugins): integrazione Git, plugin, distribuzione delle skill. In più il mio plugin **[paca-plugin-project-skills](https://github.com/gorlix/paca-plugin-project-skills)**: ogni progetto registra le sue Agent Skills. |
+| **[Rotaract 2050](https://github.com/Rotaract-2050/website)** | **34 PR accettate** sul sito ufficiale del Distretto Rotaract 2050 ([rotaract2050.org](https://www.rotaract2050.org/)). |
+| **[Rotaract MDIO](https://github.com/Rotaract-2050/mdio-website)** | Il sito del Multidistretto Italia Ovest ([multidistrettolombardo.org](https://multidistrettolombardo.org/)). |
 
 ---
 

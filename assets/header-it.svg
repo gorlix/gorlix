@@ -31,6 +31,6 @@ text{font-family:"JetBrains Mono","Fira Code",ui-monospace,SFMono-Regular,Menlo,
 <g class="in" style="animation-delay:1.5s"><text x="620" y="171" class="s m">ora</text><text x="620" y="191">Rust 🦀</text></g>
 <g class="in" style="animation-delay:1.8s"><text x="620" y="220" class="s m">web</text><text x="620" y="240">alessandrogorla.it</text></g>
 <rect x="6" y="306" width="848" height="26" rx="4" fill="#11111b"/>
-<text x="16" y="324" class="s"><tspan fill="#a6e3a1">[portfolio]</tspan>  <tspan fill="#b4befe">0:presentati.sh*</tspan>  <tspan class="m">1:homelab</tspan>  <tspan class="m">2:progetti</tspan>  <tspan class="m">3:moonlander</tspan></text>
+<text x="16" y="324" class="s"><tspan fill="#a6e3a1">[portfolio]</tspan>  <tspan fill="#b4befe">0:presentati.sh*</tspan>  <tspan class="m">1:homelab</tspan>  <tspan class="m">2:progetti</tspan>  <tspan class="m">3:opensource  4:moonlander</tspan></text>
 <text x="844" y="324" class="s m" text-anchor="end">it</text>
 </svg>
